@@ -1,0 +1,126 @@
+body {
+  margin: 0;
+  background: #f5f7fb;
+  font-family: Inter, Arial, sans-serif;
+  color: #1e293b;
+}
+
+.card {
+  border-radius: 14px;
+}
+
+.btn {
+  border-radius: 8px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.stat-card {
+  border-radius: 14px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08) !important;
+}
+
+.release-card {
+  padding: 20px;
+  border: 1px solid #e8edf4;
+  border-radius: 14px;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.release-card:hover {
+  border-color: #b7cdf5;
+  transform: translateY(-2px);
+}
+
+.progress {
+  background: #e9eef6;
+  border-radius: 20px;
+}
+
+.progress-bar {
+  background: linear-gradient(90deg, #3977d5, #6b8ee8);
+  border-radius: 20px;
+}
+
+.btn-primary {
+  background: #245fc0;
+  border-color: #245fc0;
+}
+
+.btn-primary:hover {
+  background: #174b9f;
+  border-color: #174b9f;
+}
+
+
+
+/* Release Checklist */
+.release-checklist {
+  margin-top: 20px;
+  padding: 20px;
+  background: #f8faff;
+  border: 1px solid #e5eaf2;
+  border-radius: 12px;
+}
+
+.checklist-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 12px;
+  margin-bottom: 6px;
+  border: 1px solid #edf0f5;
+  border-radius: 8px;
+  background: #ffffff;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.checklist-item:hover {
+  background: #f0f5ff;
+}
+
+.checklist-item input[type="checkbox"] {
+  display: inline-block !important;
+  appearance: auto !important;
+  -webkit-appearance: checkbox !important;
+  width: 17px !important;
+  height: 17px !important;
+  min-width: 17px;
+  margin: 0 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  cursor: pointer;
+}
+
+.checklist-item.completed span {
+  text-decoration: line-through;
+  color: #8490a2;
+}
